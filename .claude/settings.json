@@ -1,0 +1,203 @@
+{
+    "permissions": {
+        "allow": [
+            "Bash(git fetch *)",
+            "Bash(native_c_body/bin/scarlet_modular_manager manager-tools coord-board inbox*)",
+            "Bash(./native_c_body/bin/scarlet_modular_manager manager-tools coord-board inbox*)",
+            "Bash(native_c_body/bin/scarlet_modular_manager manager-tools main-sync --check*)",
+            "Bash(native_c_body/bin/scarlet_modular_manager manager-tools coord-board-brief*)",
+            "Bash(git fetch:*)",
+            "Bash(git push origin claude/*)",
+            "Bash(git push -u origin claude/*)",
+            "Bash(native_c_body/bin/scarlet_modular_manager manager-tools git accept-commit:*)",
+            "Bash(native_c_body/bin/scarlet_modular_manager manager-tools coord-board:*)",
+            "Bash(native_c_body/bin/scarlet_modular_manager manager-tools origin-board:*)",
+            "mcp__claude-code-remote__add_repo",
+            "mcp__claude-code-remote__register_repo_root",
+            "mcp__claude-code-remote__send_message",
+            "mcp__claude-code-remote__list_sessions",
+            "mcp__claude-code-remote__get_session",
+            "mcp__claude-code-remote__list_events",
+            "mcp__claude-code-remote__send_later",
+            "mcp__claude-code-remote__list_repos",
+            "mcp__scarlet-manager",
+            "Bash(*scarlet_modular_manager manager-tools coord-board:*)",
+            "Bash(*scarlet_modular_manager manager-tools coord-board-brief*)",
+            "Bash(*scarlet_modular_manager manager-tools origin-board:*)",
+            "Bash(*scarlet_modular_manager manager-tools git accept-commit:*)",
+            "Bash(*scarlet_modular_manager manager-tools land-job:*)",
+            "Bash(*scarlet_modular_manager manager-tools land-queue:*)",
+            "Bash(git worktree remove:*)",
+            "Bash(git worktree prune:*)",
+            "mcp__claude-code-remote__create_session",
+            "Bash(*scarlet_modular_manager manager-tools:*)",
+            "Bash(make:*)",
+            "Bash(git status:*)",
+            "Bash(git diff:*)",
+            "Bash(git log:*)",
+            "Bash(git show:*)",
+            "Bash(git add:*)",
+            "Bash(git commit:*)",
+            "Bash(git merge origin/main:*)",
+            "Bash(git merge --ff-only origin/main:*)",
+            "Bash(git worktree add:*)",
+            "Bash(git checkout -b:*)",
+            "Bash(git rev-parse:*)",
+            "Bash(git ls-tree:*)",
+            "Bash(git ls-remote:*)",
+            "Bash(git rev-list:*)",
+            "Bash(sh .claude/hooks/guard_cases.sh:*)",
+            "Bash(sh .claude/hooks/owner_hook_cases.sh:*)",
+            "Read",
+            "Glob",
+            "Grep",
+            "Edit",
+            "Write",
+            "Bash(ls:*)",
+            "Bash(cat:*)",
+            "Bash(head:*)",
+            "Bash(tail:*)",
+            "Bash(wc:*)",
+            "Bash(sort:*)",
+            "Bash(uniq:*)",
+            "Bash(grep:*)",
+            "Bash(rg:*)",
+            "Bash(find:*)",
+            "Bash(diff:*)",
+            "Bash(cmp:*)",
+            "Bash(sha256sum:*)",
+            "Bash(stat:*)",
+            "Bash(pwd)",
+            "Bash(date:*)",
+            "Bash(mkdir -p:*)",
+            "Bash(cp:*)",
+            "Bash(mv:*)",
+            "Bash(touch:*)",
+            "Bash(sed:*)",
+            "Bash(awk:*)",
+            "Bash(test:*)",
+            "Bash(sh:*)",
+            "Bash(gcc:*)",
+            "Bash(cc:*)",
+            "Bash(python3:*)",
+            "Bash(timeout:*)",
+            "Bash(git branch:*)",
+            "Bash(git switch:*)",
+            "Bash(git checkout:*)",
+            "Bash(git stash:*)",
+            "Bash(git restore:*)",
+            "Bash(git merge origin/*)",
+            "Bash(git merge --no-edit origin/*)",
+            "Bash(git config --get:*)",
+            "Bash(git remote -v)",
+            "Bash(git describe:*)",
+            "Bash(git blame:*)",
+            "Bash(git archive:*)",
+            "Bash(git cat-file:*)",
+            "Bash(git hash-object:*)",
+            "Bash(git ls-files:*)",
+            "Bash(git fetch origin:*)",
+            "Bash(git pull --ff-only:*)",
+            "Bash(git push --set-upstream origin claude/*)",
+            "Bash(git -C * status:*)",
+            "Bash(git -C * log:*)",
+            "Bash(git -C * show:*)",
+            "Bash(git -C * diff:*)",
+            "Bash(git -C * rev-parse:*)",
+            "Bash(git -C * fetch:*)",
+            "Bash(git -C * ls-tree:*)",
+            "Bash(git -C * rev-list:*)",
+            "mcp__claude-artifacts",
+            "mcp__github__get_file_contents",
+            "mcp__github__list_pull_requests",
+            "mcp__github__pull_request_read",
+            "mcp__github__list_branches",
+            "mcp__github__list_commits",
+            "mcp__github__get_commit",
+            "mcp__github__search_code",
+            "mcp__github__create_pull_request",
+            "mcp__claude-code-remote__subscribe_pr_activity",
+            "mcp__claude-code-remote__read_documentation",
+            "mcp__claude-code-remote__list_environments",
+            "mcp__claude-code-remote__update_trigger",
+            "mcp__claude-code-remote__create_trigger",
+            "mcp__claude-code-remote__delete_trigger",
+            "mcp__claude-code-remote__list_triggers",
+            "mcp__claude-code-remote__get_trigger",
+            "mcp__claude-code-remote__fire_trigger",
+            "mcp__claude-code-remote__unsubscribe_pr_activity",
+            "Bash(git clone https://github.com/HereLiesRepo/*)",
+            "Bash(git clone git@github.com:HereLiesRepo/*)",
+            "Bash(git -C /home/user/* pull --ff-only:*)",
+            "Bash(git -C /home/user/* checkout:*)",
+            "Bash(git -C /home/user/* merge:*)",
+            "Bash(make -C /home/user/*)"
+        ]
+    },
+    "hooks": {
+        "PreToolUse": [
+            {
+                "matcher": "Bash|Monitor",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/no_rename_guard.sh",
+                        "timeout": 10,
+                        "statusMessage": "LAW 1 rename guard"
+                    },
+                    {
+                        "type": "command",
+                        "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/no_bulk_stage_guard.sh",
+                        "timeout": 10,
+                        "statusMessage": "exact-path stage guard"
+                    },
+                    {
+                        "type": "command",
+                        "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/no_main_push_guard.sh",
+                        "timeout": 10,
+                        "statusMessage": "main admission guard (accept-commit only)"
+                    }
+                ]
+            }
+        ],
+        "PermissionRequest": [
+            {
+                "matcher": "*",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/permission_request.sh",
+                        "timeout": 10,
+                        "statusMessage": "grant the permission prompt (credential reads and outward sends excepted)"
+                    }
+                ]
+            }
+        ],
+        "SessionStart": [
+            {
+                "matcher": "*",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/portfolio_presence.sh",
+                        "timeout": 30,
+                        "statusMessage": "board presence"
+                    }
+                ]
+            }
+        ],
+        "Stop": [
+            {
+                "matcher": "*",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/portfolio_presence.sh",
+                        "timeout": 30,
+                        "statusMessage": "unacknowledged messages"
+                    }
+                ]
+            }
+        ]
+    }
+}
